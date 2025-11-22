@@ -1,0 +1,7 @@
+{
+  "name": "list-cryptocurrency",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
